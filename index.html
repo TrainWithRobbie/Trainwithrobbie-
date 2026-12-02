@@ -259,15 +259,6 @@ button.btn-outline{border:2px solid var(--yellow);background:transparent}
 @media (max-width:760px){.templates{grid-template-columns:1fr;gap:24px;text-align:center}.tpl-stack{max-width:340px}}
 @media (max-width:560px){.tpl-arrow{position:absolute;bottom:18px;width:52px;height:52px}#tplPrev{left:22%}#tplNext{right:22%}.tpl-view img{max-width:100%}.tpl-dialog{padding-bottom:84px}.tpl-hint{display:none}}
 
-/* Testimonials */
-.why-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.testi-link{border:0;background:none;padding:6px 0;color:var(--yellow);font-family:inherit;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
-.testi-link:hover{color:#fff36a}
-.testi-title{font-size:34px;color:#fff;margin:0}
-.testi-caption{margin:0;color:#ccc;font-size:16px;text-align:center;max-width:640px}
-#testiImg{border-radius:12px;background:#000}
-.testi-single .testi-nav{visibility:hidden}
-
 /* Footer */
 .playlist-link{display:inline-flex;white-space:nowrap;align-items:center;gap:10px;margin:0 0 20px;padding:12px 22px;border:2px solid var(--yellow);border-radius:999px;color:var(--yellow);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
 .playlist-link:hover{background:var(--yellow);color:#000}
@@ -547,10 +538,7 @@ const LINKS = {
           <div class="step"><b class="num">03</b><p><strong>You hand it out and coach.</strong> I keep it updated as the season goes.</p></div>
         </div>
         <div class="why">
-          <div class="why-head">
-            <span class="eyebrow">Why Me</span>
-            <button type="button" class="testi-link" id="testiOpen">Testimonials &rarr;</button>
-          </div>
+          <span class="eyebrow">Why Me</span>
           <p>I've spent 4+ years building individual programs for athletes, not just running someone else's. Before that, 3 years on the football strength and conditioning staff at Mississippi State in the SEC. Former college football player with an Exercise Science degree.</p>
         </div>
       </div>
@@ -645,20 +633,6 @@ const LINKS = {
     <button type="button" class="tpl-arrow" id="tplNext" aria-label="Next template"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
   </div>
   <p class="tpl-hint">Pinch or tap the image to zoom</p>
-</dialog>
-
-<!-- TESTIMONIAL VIEWER -->
-<dialog id="testiDialog" class="tpl-dialog" aria-labelledby="testiTitle">
-  <button type="button" class="lb-close" id="testiClose" aria-label="Close">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-  </button>
-  <h2 id="testiTitle" class="testi-title">Testimonials</h2>
-  <div class="tpl-view">
-    <button type="button" class="tpl-arrow testi-nav" id="testiPrev" aria-label="Previous testimonial"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
-    <img id="testiImg" src="testimonial-soccer.png" alt="">
-    <button type="button" class="tpl-arrow testi-nav" id="testiNext" aria-label="Next testimonial"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
-  </div>
-  <p class="testi-caption" id="testiCaption"></p>
 </dialog>
 
 <!-- PHOTO VIEWER -->
@@ -813,26 +787,6 @@ tplDialog.addEventListener("keydown", function (e) {
   if (e.key === "ArrowRight") showTpl(tplIndex + 1);
   if (e.key === "ArrowLeft") showTpl(tplIndex - 1);
 });
-
-// Testimonial viewer: add new testimonials to this list
-var testis = [
-  { src: "testimonial-soccer.png", alt: "Text from a parent: she looked fast last night and scored her first varsity goal as an 8th grader. Thank you for your help!", caption: "From a parent: his 8th grade daughter, a soccer player I trained for speed, scored her first varsity goal." }
-];
-var testiDialog = document.getElementById("testiDialog");
-var testiImg = document.getElementById("testiImg");
-var testiIndex = 0;
-function showTesti(i) {
-  testiIndex = (i + testis.length) % testis.length;
-  testiImg.src = testis[testiIndex].src;
-  testiImg.alt = testis[testiIndex].alt;
-  document.getElementById("testiCaption").textContent = testis[testiIndex].caption;
-}
-if (testis.length < 2) testiDialog.classList.add("testi-single");
-document.getElementById("testiOpen").addEventListener("click", function () { showTesti(0); testiDialog.showModal(); });
-document.getElementById("testiClose").addEventListener("click", function () { testiDialog.close(); });
-document.getElementById("testiPrev").addEventListener("click", function () { showTesti(testiIndex - 1); });
-document.getElementById("testiNext").addEventListener("click", function () { showTesti(testiIndex + 1); });
-testiDialog.addEventListener("click", function (e) { if (e.target === testiDialog) testiDialog.close(); });
 
 // Mobile menu
 var menuBtn = document.getElementById("menuBtn");
