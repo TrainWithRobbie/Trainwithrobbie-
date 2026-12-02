@@ -227,6 +227,9 @@ button.btn-outline{border:2px solid var(--yellow);background:transparent}
 .lb-close{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .lb-close:hover{color:var(--yellow)}
 
+.spots-price{display:block;margin-top:4px;color:var(--yellow);font-weight:700;font-size:14px;letter-spacing:.04em}
+.team-price{font-weight:800}
+.spots-min{display:block;color:#bdbdbd;font-size:12px;font-weight:600;letter-spacing:.04em;margin-top:2px}
 /* Templates */
 .hs-side{margin-left:auto;display:flex;align-items:center;gap:22px;flex-shrink:0}
 .hs-side .spots{margin-left:0}
@@ -258,6 +261,15 @@ button.btn-outline{border:2px solid var(--yellow);background:transparent}
 .tpl-hint{margin:0;font-size:13px;color:#999}
 @media (max-width:760px){.templates{grid-template-columns:1fr;gap:24px;text-align:center}.tpl-stack{max-width:340px}}
 @media (max-width:560px){.tpl-arrow{position:absolute;bottom:18px;width:52px;height:52px}#tplPrev{left:22%}#tplNext{right:22%}.tpl-view img{max-width:100%}.tpl-dialog{padding-bottom:84px}.tpl-hint{display:none}}
+
+/* Testimonials */
+.why-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.testi-link{border:0;background:none;padding:6px 0;color:var(--yellow);font-family:inherit;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.testi-link:hover{color:#fff36a}
+.testi-title{font-size:34px;color:#fff;margin:0}
+.testi-caption{margin:0;color:#ccc;font-size:16px;text-align:center;max-width:640px}
+#testiImg{border-radius:12px;background:#000}
+.testi-single .testi-nav{visibility:hidden}
 
 /* Footer */
 .playlist-link{display:inline-flex;white-space:nowrap;align-items:center;gap:10px;margin:0 0 20px;padding:12px 22px;border:2px solid var(--yellow);border-radius:999px;color:var(--yellow);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
@@ -514,7 +526,7 @@ const LINKS = {
           </span>
           <span class="tpl-cap"><b>3 &amp; 4-Day Templates</b><span>Tap to view</span></span>
         </button>
-        <div class="spots"><small>Limited Spots</small><b>Only 5 Teams</b></div>
+        <div class="spots"><small>Limited Spots</small><b>Only 5 Teams</b><span class="spots-price">$250/month per team</span><span class="spots-min">6-month minimum</span></div>
       </div>
     </div>
 
@@ -525,7 +537,7 @@ const LINKS = {
           <div class="feat"><h4>Year-Round Programming</h4><p>Offseason, preseason, and in-season training planned out for you.</p></div>
           <div class="feat"><h4>Built Around Your Team</h4><p>Fit to your sport, your schedule, your weight room, and your equipment.</p></div>
           <div class="feat"><h4>Speed and Performance</h4><p>Warm-ups, speed, agility, and conditioning included, not just lifting.</p></div>
-          <div class="feat"><h4>Ready to Hand Out</h4><p>Clear workout sheets your athletes can follow from day one.</p></div>
+          <div class="feat"><h4>Ready to Print</h4><p>New printable PDF workout sheets every 2 weeks, ready to hand out to your athletes.</p></div>
           <div class="feat"><h4>Demos and Coaching Cues</h4><p>Exercise demos and simple cues so you and your staff can coach it with confidence.</p></div>
           <div class="feat"><h4>Direct Access to Me</h4><p>Questions, schedule changes, or adjustments. I've got it covered.</p></div>
         </div>
@@ -538,7 +550,10 @@ const LINKS = {
           <div class="step"><b class="num">03</b><p><strong>You hand it out and coach.</strong> I keep it updated as the season goes.</p></div>
         </div>
         <div class="why">
-          <span class="eyebrow">Why Me</span>
+          <div class="why-head">
+            <span class="eyebrow">Why Me</span>
+            <button type="button" class="testi-link" id="testiOpen">Testimonials &rarr;</button>
+          </div>
           <p>I've spent 4+ years building individual programs for athletes, not just running someone else's. Before that, 3 years on the football strength and conditioning staff at Mississippi State in the SEC. Former college football player with an Exercise Science degree.</p>
         </div>
       </div>
@@ -564,7 +579,7 @@ const LINKS = {
     <div class="yellow-bar">
       <div>
         <h3>Claim one of 5 team spots</h3>
-        <p>Once the spots are filled, they're filled.</p>
+        <p><b class="team-price">$250/month per team</b> with a 6-month minimum, any roster size. Once the spots are filled, they're filled.</p>
       </div>
       <a class="btn btn-black" data-link="teamCall" href="#">Book a Call</a>
     </div>
@@ -633,6 +648,20 @@ const LINKS = {
     <button type="button" class="tpl-arrow" id="tplNext" aria-label="Next template"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
   </div>
   <p class="tpl-hint">Pinch or tap the image to zoom</p>
+</dialog>
+
+<!-- TESTIMONIAL VIEWER -->
+<dialog id="testiDialog" class="tpl-dialog" aria-labelledby="testiTitle">
+  <button type="button" class="lb-close" id="testiClose" aria-label="Close">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+  </button>
+  <h2 id="testiTitle" class="testi-title">Testimonials</h2>
+  <div class="tpl-view">
+    <button type="button" class="tpl-arrow testi-nav" id="testiPrev" aria-label="Previous testimonial"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <img id="testiImg" src="testimonial-soccer.png" alt="">
+    <button type="button" class="tpl-arrow testi-nav" id="testiNext" aria-label="Next testimonial"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+  </div>
+  <p class="testi-caption" id="testiCaption"></p>
 </dialog>
 
 <!-- PHOTO VIEWER -->
@@ -787,6 +816,26 @@ tplDialog.addEventListener("keydown", function (e) {
   if (e.key === "ArrowRight") showTpl(tplIndex + 1);
   if (e.key === "ArrowLeft") showTpl(tplIndex - 1);
 });
+
+// Testimonial viewer: add new testimonials to this list
+var testis = [
+  { src: "testimonial-soccer.png", alt: "Text from a parent: she looked fast last night and scored her first varsity goal as an 8th grader. Thank you for your help!", caption: "From a parent: his 8th grade daughter, a soccer player I trained for speed, scored her first varsity goal." }
+];
+var testiDialog = document.getElementById("testiDialog");
+var testiImg = document.getElementById("testiImg");
+var testiIndex = 0;
+function showTesti(i) {
+  testiIndex = (i + testis.length) % testis.length;
+  testiImg.src = testis[testiIndex].src;
+  testiImg.alt = testis[testiIndex].alt;
+  document.getElementById("testiCaption").textContent = testis[testiIndex].caption;
+}
+if (testis.length < 2) testiDialog.classList.add("testi-single");
+document.getElementById("testiOpen").addEventListener("click", function () { showTesti(0); testiDialog.showModal(); });
+document.getElementById("testiClose").addEventListener("click", function () { testiDialog.close(); });
+document.getElementById("testiPrev").addEventListener("click", function () { showTesti(testiIndex - 1); });
+document.getElementById("testiNext").addEventListener("click", function () { showTesti(testiIndex + 1); });
+testiDialog.addEventListener("click", function (e) { if (e.target === testiDialog) testiDialog.close(); });
 
 // Mobile menu
 var menuBtn = document.getElementById("menuBtn");
