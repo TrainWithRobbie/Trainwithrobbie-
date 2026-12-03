@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teach the Clean: Video Demos | TrainingWithRobbie</title>
+<meta name="description" content="Free video demos of every drill I use to teach athletes the clean, plus my full 3-part breakdown.">
+<link rel="icon" href="logo.png">
+<meta property="og:title" content="Teach the Clean: Video Demos | TrainingWithRobbie">
+<meta property="og:description" content="Free video demos of every drill I use to teach athletes the clean.">
+<meta property="og:url" content="https://trainwithrobbie.github.io/Trainwithrobbie-/teach-the-clean.html">
+<meta property="og:image" content="https://trainwithrobbie.github.io/Trainwithrobbie-/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#F1E21A;--panel:#111;--muted:#c4c4c4}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#f2f2f2;font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--yellow)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.05;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1c1c1c}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.02em}
+.brand img{width:44px}
+.back{color:var(--yellow);font-weight:700;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.hero{padding:44px 0 10px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow)}
+.hero h1{font-size:clamp(44px,9vw,72px);margin:6px 0 10px}
+.hero p{color:var(--muted);font-size:17px;margin:0 0 8px;max-width:640px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.jump a{border:1px solid #333;border-radius:999px;padding:7px 14px;font-size:14px;color:#fff;text-decoration:none}
+.jump a:hover{border-color:var(--yellow);color:var(--yellow)}
+.block{padding:34px 0 6px}
+.block h2{font-size:34px;margin-bottom:4px}
+.note{color:var(--muted);font-size:15px;margin:0 0 14px}
+.sub{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin:22px 0 8px}
+.list{border:1px solid #262626;border-radius:14px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;width:100%;padding:14px 16px;background:var(--panel);border:0;border-top:1px solid #222;color:#fff;font:inherit;text-align:left}
+.row:first-child{border-top:0}
+button.row{cursor:pointer}
+button.row:hover{background:#1a1a1a}
+.play{flex:0 0 34px;height:34px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+.play svg{margin-left:2px}
+.noplay{flex:0 0 34px;height:34px;border-radius:50%;border:1px dashed #444}
+.name{flex:1;font-weight:600;font-size:15px}
+.dose{color:var(--yellow);font-weight:700;font-size:14px;white-space:nowrap}
+.cta{margin:46px 0 60px;background:var(--yellow);color:#000;border-radius:16px;padding:28px 24px;text-align:center}
+.cta h2{font-size:32px;margin-bottom:6px}
+.cta p{margin:0 0 16px}
+.cta a{display:inline-block;background:#000;color:var(--yellow);font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:14px 24px;border-radius:8px}
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh}
+dialog::backdrop{background:rgba(0,0,0,.97)}
+.player{width:min(92vw,560px);display:flex;flex-direction:column;gap:12px;align-items:center}
+.player h3{font-size:26px;color:#fff;text-align:center}
+.player .pdose{color:var(--yellow);font-weight:700;margin-top:-6px}
+.player video{width:100%;max-height:68vh;background:#111;border-radius:12px;object-fit:contain}
+.clips{display:flex;gap:8px}
+.clips button{border:1px solid #444;background:none;color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.clips button.on{background:var(--yellow);border-color:var(--yellow);color:#000;font-weight:700}
+.x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+@media (max-width:520px){.row{padding:13px 12px;gap:11px}.name{font-size:14px}.dose{font-size:13px}}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.part{position:relative;padding:0;border:1px solid #333;border-radius:14px;overflow:hidden;background:#111;cursor:pointer;aspect-ratio:9/16;color:#fff;font:inherit}
+.part img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.part:hover{border-color:var(--yellow)}
+.pplay{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+.pplay .play{background:none}
+.pname{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-weight:700;font-size:14px;text-align:left}
+@media (max-width:520px){.parts{gap:8px}.pname{font-size:12px;padding:20px 7px 8px}.pplay{width:32px;height:32px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.png" alt="">TrainingWithRobbie</a>
+  <a class="back" href="index.html">&larr; Home</a>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <span class="eyebrow">Free Video Demos</span>
+    <h1>Teach the Clean</h1>
+    <p>The progression I use to teach athletes the clean, one piece at a time. Watch the full breakdown, then use the drill demos as you go.</p>
+  </section>
+  <section class="block" id="breakdown"><h2>The Full Breakdown</h2><p class="note">Me talking through each phase. Turn your sound on.</p>
+<div class="parts">
+<button type="button" class="part" data-i="0"><img src="tc-part1-warm-ups.jpg" alt="" loading="lazy"><span class="pplay"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span></span><span class="pname">Part 1: Clean Warm-Ups</span></button>
+<button type="button" class="part" data-i="1"><img src="tc-part2-321-drill.jpg" alt="" loading="lazy"><span class="pplay"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span></span><span class="pname">Part 2: The 3-2-1 Drill</span></button>
+<button type="button" class="part" data-i="2"><img src="tc-part3a.jpg" alt="" loading="lazy"><span class="pplay"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span></span><span class="pname">Part 3A: Hang Clean vs Clean</span></button>
+<button type="button" class="part" data-i="3"><img src="tc-part3b.jpg" alt="" loading="lazy"><span class="pplay"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span></span><span class="pname">Part 3B: From the Floor</span></button>
+</div>
+</section>
+<section class="block" id="drills"><h2>Drill Demos</h2><p class="note">Every drill on its own, in order. Master each one before moving to the next.</p>
+<p class="sub">Phase 1: Clean Warm-Up</p>
+<div class="list">
+<button type="button" class="row" data-i="4"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">Snap Downs</span><span class="dose">Watch</span></button>
+<button type="button" class="row" data-i="5"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">Hamstring Jumps</span><span class="dose">Watch</span></button>
+<button type="button" class="row" data-i="6"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">Fighter Jets</span><span class="dose">Watch</span></button>
+<button type="button" class="row" data-i="7"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">Muscle Clean</span><span class="dose">Watch</span></button>
+</div>
+<p class="sub">Phase 2: The 3-2-1 Drill</p>
+<div class="list">
+<button type="button" class="row" data-i="8"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">3 Position Jump Shrugs</span><span class="dose">Watch</span></button>
+<button type="button" class="row" data-i="9"><span class="play"><svg width="14" height="14" viewBox="0 0 24 24" fill="#000" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span><span class="name">3 Position Power Catches</span><span class="dose">Watch</span></button>
+</div>
+<p class="note" style="margin-top:16px">Want the cues and positions written out? <a href="index.html#join">Get the free Teach the Clean guide</a>.</p>
+</section>
+<div class="cta"><h2>Want the full program?</h2><p>Every program I write comes with demos like these. Let's talk about your goals.</p><a href="https://calendly.com/rbswart42/30min" target="_blank" rel="noopener">Book a Free Consultation</a></div>
+</main>
+<dialog id="vd" aria-labelledby="vdTitle">
+  <button type="button" class="x" id="vdClose" aria-label="Close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <div class="player">
+    <h3 id="vdTitle"></h3><div class="pdose" id="vdDose"></div>
+    <video id="vdVideo" playsinline muted loop autoplay controls preload="auto"></video>
+    <div class="clips" id="vdClips"></div>
+  </div>
+</dialog>
+<script>
+var EX = [{"n": "Part 1: Clean Warm-Ups", "d": "Full breakdown", "v": ["tc-part1-warm-ups.mp4"], "a": 1}, {"n": "Part 2: The 3-2-1 Drill", "d": "Full breakdown", "v": ["tc-part2-321-drill.mp4"], "a": 1}, {"n": "Part 3A: Hang Clean vs Clean", "d": "Full breakdown", "v": ["tc-part3a.mp4"], "a": 1}, {"n": "Part 3B: From the Floor", "d": "Full breakdown", "v": ["tc-part3b.mp4"], "a": 1}, {"n": "Snap Downs", "d": "Phase 1: Clean Warm-Up", "v": ["tc-snap-downs.mp4"]}, {"n": "Hamstring Jumps", "d": "Phase 1: Clean Warm-Up", "v": ["tc-hamstring-jumps.mp4"]}, {"n": "Fighter Jets", "d": "Phase 1: Clean Warm-Up", "v": ["tc-fighter-jets.mp4"]}, {"n": "Muscle Clean", "d": "Phase 1: Clean Warm-Up", "v": ["tc-muscle-clean.mp4"]}, {"n": "3 Position Jump Shrugs", "d": "Phase 2: The 3-2-1 Drill", "v": ["tc-3-position-jump-shrugs.mp4"]}, {"n": "3 Position Power Catches", "d": "Phase 2: The 3-2-1 Drill", "v": ["tc-3-position-power-catches.mp4"]}];
+var vd=document.getElementById("vd"), vid=document.getElementById("vdVideo"), clips=document.getElementById("vdClips");
+function setClip(e,k){
+  vid.muted=!e.a; vid.loop=!e.a;
+  vid.src=e.v[k]; vid.play().catch(function(){});
+  [].forEach.call(clips.children,function(b,j){b.classList.toggle("on",j===k);});
+}
+function openEx(i){
+  var e=EX[i];
+  document.getElementById("vdTitle").textContent=e.n;
+  document.getElementById("vdDose").textContent=e.d;
+  clips.innerHTML="";
+  if(e.v.length>1){e.v.forEach(function(_,k){var b=document.createElement("button");b.type="button";b.textContent="Clip "+(k+1);b.onclick=function(){setClip(e,k);};clips.appendChild(b);});}
+  vd.showModal(); setClip(e,0);
+}
+document.querySelectorAll("button.row,button.part").forEach(function(b){b.addEventListener("click",function(){openEx(+b.dataset.i);});});
+function closeV(){vid.pause();vid.removeAttribute("src");vid.load();vd.close();}
+document.getElementById("vdClose").addEventListener("click",closeV);
+vd.addEventListener("click",function(e){if(e.target===vd)closeV();});
+vd.addEventListener("cancel",function(e){e.preventDefault();closeV();});
+</script>
+</body>
+</html>
