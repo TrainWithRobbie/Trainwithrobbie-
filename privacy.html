@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | TrainingWithRobbie</title>
+<meta name="description" content="How TrainingWithRobbie collects, uses, and protects your information.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--yellow:#F1E21A;--panel:#111;--muted:#c4c4c4}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:#f2f2f2;font-family:Inter,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--yellow)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.05;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.top{position:sticky;top:0;z-index:5;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);border-bottom:1px solid #1c1c1c}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:Anton,sans-serif;font-size:20px;letter-spacing:.02em}
+.brand img{width:44px}
+.back{color:var(--yellow);font-weight:700;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.06em}
+.hero{padding:44px 0 10px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--yellow)}
+.hero h1{font-size:clamp(44px,9vw,72px);margin:6px 0 10px}
+.hero p{color:var(--muted);font-size:17px;margin:0 0 8px;max-width:640px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.jump a{border:1px solid #333;border-radius:999px;padding:7px 14px;font-size:14px;color:#fff;text-decoration:none}
+.jump a:hover{border-color:var(--yellow);color:var(--yellow)}
+.block{padding:34px 0 6px}
+.block h2{font-size:34px;margin-bottom:4px}
+.note{color:var(--muted);font-size:15px;margin:0 0 14px}
+.sub{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin:22px 0 8px}
+.list{border:1px solid #262626;border-radius:14px;overflow:hidden}
+.row{display:flex;align-items:center;gap:14px;width:100%;padding:14px 16px;background:var(--panel);border:0;border-top:1px solid #222;color:#fff;font:inherit;text-align:left}
+.row:first-child{border-top:0}
+button.row{cursor:pointer}
+button.row:hover{background:#1a1a1a}
+.play{flex:0 0 34px;height:34px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+.play svg{margin-left:2px}
+.noplay{flex:0 0 34px;height:34px;border-radius:50%;border:1px dashed #444}
+.name{flex:1;font-weight:600;font-size:15px}
+.dose{color:var(--yellow);font-weight:700;font-size:14px;white-space:nowrap}
+.cta{margin:46px 0 60px;background:var(--yellow);color:#000;border-radius:16px;padding:28px 24px;text-align:center}
+.cta h2{font-size:32px;margin-bottom:6px}
+.cta p{margin:0 0 16px}
+.cta a{display:inline-block;background:#000;color:var(--yellow);font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:14px 24px;border-radius:8px}
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh}
+dialog::backdrop{background:rgba(0,0,0,.97)}
+.player{width:min(92vw,560px);display:flex;flex-direction:column;gap:12px;align-items:center}
+.player h3{font-size:26px;color:#fff;text-align:center}
+.player .pdose{color:var(--yellow);font-weight:700;margin-top:-6px}
+.player video{width:100%;max-height:68vh;background:#111;border-radius:12px;object-fit:contain}
+.clips{display:flex;gap:8px}
+.clips button{border:1px solid #444;background:none;color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.clips button.on{background:var(--yellow);border-color:var(--yellow);color:#000;font-weight:700}
+.x{position:fixed;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+@media (max-width:520px){.row{padding:13px 12px;gap:11px}.name{font-size:14px}.dose{font-size:13px}}
+.parts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:700px){.parts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.part{position:relative;padding:0;border:1px solid #333;border-radius:14px;overflow:hidden;background:#111;cursor:pointer;aspect-ratio:9/16;color:#fff;font:inherit}
+.part img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85}
+.part:hover{border-color:var(--yellow)}
+.pplay{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+.pplay .play{background:none}
+.pname{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.9));font-weight:700;font-size:14px;text-align:left}
+@media (max-width:520px){.parts{gap:8px}.pname{font-size:12px;padding:20px 7px 8px}.pplay{width:32px;height:32px}}
+.guide-cta{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#111;border:1px solid #333;border-left:4px solid var(--yellow);border-radius:14px;padding:18px 20px}
+.guide-cta b{display:block;color:#fff;font-size:16px}
+.guide-cta span{color:var(--muted);font-size:14px}
+.guide-btn{display:inline-block;background:var(--yellow);color:#000;font-weight:700;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:14px 22px;border-radius:8px;white-space:nowrap}
+.guide-btn:hover{background:#fff36a}
+@media (max-width:520px){.guide-btn{width:100%;text-align:center}}
+.terms h2{font-size:32px;margin:40px 0 6px}
+.terms h3{font-size:20px;margin:22px 0 6px;color:var(--yellow)}
+.terms p,.terms li{color:#ddd;font-size:16px;line-height:1.6}
+.terms ul{padding-left:20px}
+.terms .upd{color:var(--muted);font-size:14px}
+.terms nav a{display:inline-block;margin:0 12px 8px 0;border:1px solid #333;border-radius:999px;padding:7px 14px;color:#fff;text-decoration:none;font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="logo.png" alt="">TrainingWithRobbie</a>
+  <a class="back" href="index.html">&larr; Home</a>
+</div></header>
+<main class="wrap terms">
+<section class="hero">
+<span class="eyebrow">TrainingWithRobbie</span>
+<h1>Privacy Policy</h1>
+<p class="upd">Last updated December 3, 2026</p>
+<p>This policy explains what information TrainingWithRobbie (run by Robert) collects, how it's used, and how it's protected.</p>
+</section>
+<section>
+<h3>Information I collect</h3>
+<ul>
+<li><b>Email address</b>, when you sign up for a free guide.</li>
+<li><b>Application and intake answers</b>, such as your name, contact info, age, sport, training history, goals, and any injuries you share, when you apply for coaching or fill out a check-in.</li>
+<li><b>Payment information</b>, when you buy coaching. Payments are processed by Stripe, and programs are sold through Ko-fi. I never see or store your full card or bank details.</li>
+<li><b>Booking details</b>, when you schedule a call through Calendly.</li>
+<li><b>Messages and videos</b> you send me for check-ins or form review.</li>
+</ul>
+<h3>How I use it</h3>
+<ul>
+<li>To deliver your coaching and programs, and to respond to you.</li>
+<li>To send the free guide you asked for and occasional training emails. You can unsubscribe at any time.</li>
+<li>To process payments and keep basic business and tax records.</li>
+</ul>
+<h3>Who it's shared with</h3>
+<p>I don't sell your information. It's shared only with the services I use to run the business, and only as needed for them to work: Google (Forms and Gmail), Stripe and Ko-fi (payments), Calendly (scheduling), and Instagram (if you message me there). Each follows its own privacy policy. I may also share information if required by law.</p>
+<h3>How it's sent and protected</h3>
+<p>Information is sent through these services over encrypted connections (HTTPS). Access to your information is limited to me, and accounts are protected with passwords and two-factor authentication where available.</p>
+<h3>Testimonials</h3>
+<p>I only share client results or messages publicly with permission, and with names or identifying details removed unless you agree otherwise.</p>
+<h3>Minors</h3>
+<p>Athletes under 18 need a parent or guardian to complete purchases and agree to coaching. Parents can ask what information I have about their child at any time.</p>
+<h3>Your choices</h3>
+<p>You can ask me to see, correct, or delete your information at any time by emailing <a href="mailto:rbswart42@gmail.com">rbswart42@gmail.com</a>. Payment records may be kept as long as required for tax purposes.</p>
+<h3>Website</h3>
+<p>This website does not use advertising trackers. The site itself is hosted by GitHub Pages, which may log basic technical data like IP addresses.</p>
+<h3>Changes</h3>
+<p>If this policy changes, the updated version will be posted here with a new date.</p>
+</section>
+<p style="margin:40px 0 60px;color:var(--muted)">Questions? Email <a href="mailto:rbswart42@gmail.com">rbswart42@gmail.com</a> or <a href="https://www.instagram.com/trainingwithrobbie">DM me on Instagram</a>.</p>
+</main>
+</body>
+</html>
